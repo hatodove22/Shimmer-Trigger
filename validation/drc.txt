@@ -1,5 +1,5 @@
-** Drc report for ecad\ShimmerTrigger.kicad_pcb **
-** Created on 2026-12-26 12:12:22 **
+** Drc report for ecad/ShimmerTrigger.kicad_pcb **
+** Created on 2026-12-26 13:01:39 **
 
 ** Found 0 DRC violations **
 

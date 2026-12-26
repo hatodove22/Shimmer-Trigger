@@ -1,0 +1,2 @@
+PASS J2-3: independent no-net plated copper island, no tracks/vias in 1 mm envelope, both filled-zone layers clear on 5-degree radial sampling
+PASS J2-4: independent no-net plated copper island, no tracks/vias in 1 mm envelope, both filled-zone layers clear on 5-degree radial sampling

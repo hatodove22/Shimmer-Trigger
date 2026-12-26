@@ -21,8 +21,7 @@ U4,TLV431AIDBZR,TLV431AIDBZR,C56765,PCBA,ShimmerTrigger:SOT-23
 R8,12.1k 1%,12.1k,C100740,PCBA,ShimmerTrigger:R_0603_1608Metric
 R9,10k 1%,10k,C25804,PCBA,ShimmerTrigger:R_0603_1608Metric
 D2,BAT54S,BAT54S,C181201,PCBA,ShimmerTrigger:SOT-23
-J1,Korean Hroparts PJ-320D-4A,PJ-320D-4A,C95562,DNP alternate,ShimmerTrigger:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal
-J2,SM02B-GHS-TB(LF)(SN),SM02B-GHS-TB,C189893,PCBA,ShimmerTrigger:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal
+J2,Solder pigtail leads,TIP / ISO_GND / RING PARK,,manual/consign,ShimmerTrigger:WireSolder_4x_Parking_PTH
 H1,M2,M2 mounting,,mechanical,ShimmerTrigger:MountingHole_2.2mm_M2
 H2,M2,M2 mounting,,mechanical,ShimmerTrigger:MountingHole_2.2mm_M2
 H3,M2,M2 mounting,,mechanical,ShimmerTrigger:MountingHole_2.2mm_M2

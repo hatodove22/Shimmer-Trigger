@@ -1,85 +1,594 @@
 {
-  "base_valid": true,
-  "lid_valid": true,
-  "base_solid_count": 1,
-  "lid_solid_count": 1,
-  "base_lid_overlap_mm3": 0.0,
-  "pcb_base_overlap_mm3": 0.0,
-  "pcb_lid_overlap_mm3": 0.0,
-  "pkg_base_overlap_mm3": 0.0,
-  "pkg_lid_overlap_mm3": 0.0,
-  "XIAO_base_overlap_mm3": 0.0,
-  "XIAO_lid_overlap_mm3": 0.0,
-  "LED_base_overlap_mm3": 0.0,
-  "LED_lid_overlap_mm3": 0.0,
-  "GH_proxy_base_overlap_mm3": 0.0,
-  "GH_proxy_lid_overlap_mm3": 0.0,
-  "USB_proxy_base_overlap_mm3": 0.0,
-  "USB_proxy_lid_overlap_mm3": 0.0,
-  "outward_L_-55_hook_keeper_overlap_mm3": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-  ],
-  "outward_R_-55_hook_keeper_overlap_mm3": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-  ],
-  "outward_L_-28_hook_keeper_overlap_mm3": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-  ],
-  "outward_R_-28_hook_keeper_overlap_mm3": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-  ],
-  "ideal_beam_strain_0.40_mm_percent": 0.2222222222222222,
-  "ideal_beam_strain_0.50_mm_percent": 0.2777777777777778,
-  "ideal_beam_strain_0.60_mm_percent": 0.3333333333333333,
-  "ideal_beam_strain_0.80_mm_percent": 0.4444444444444444,
-  "WhiteCable_base_intersection_mm3": 0.0,
-  "WhiteCable_lid_intersection_mm3": 0.0,
-  "Wire_9.0_base_intersection_mm3": 0.0,
-  "Wire_9.0_lid_intersection_mm3": 0.0,
-  "Wire_10.0_base_intersection_mm3": 0.0,
-  "Wire_10.0_lid_intersection_mm3": 0.0,
-  "CableTie_base_intersection_mm3": 0.0,
-  "CableTie_lid_intersection_mm3": 0.0,
-  "root_nominal_direct_stress_at_10_N_MPa": 0.08900756564307967,
-  "root_nominal_bending_stress_at_10_N_MPa": 0.4317282856893304
+  "R4_0": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "L1_2": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "L1_3": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "L1_4": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "L1_5": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "L1_6": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "R1_7": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "U1_8": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "U1_9": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "C1_10": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "U1_11": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "R4_12": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "L1_13": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "U1_14": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "R8_15": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "R6_16": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "U4_17": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "Q1_18": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "R5_19": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "C1_20": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "C4_21": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "C2_22": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "R2_23": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "R3_24": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "R9_25": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "R7_26": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "D2_27": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "C3_28": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "U2_29": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "U3_30": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_0": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_1": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_2": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_3": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_4": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_5": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_6": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_7": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_8": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_9": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_10": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_11": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_12": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_13": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_14": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_15": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_16": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_17": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_18": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_19": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_20": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_21": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_22": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_23": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_24": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_25": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_26": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_27": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_28": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_29": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_30": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_31": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_32": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_33": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_34": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_35": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_36": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_37": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_38": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_39": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_40": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_41": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_42": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_43": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_44": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_45": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_46": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_47": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_48": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_49": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_50": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_51": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_52": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_53": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_54": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_55": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_56": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_57": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_58": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_59": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_60": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_61": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_62": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_63": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_64": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_65": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_66": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_67": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_68": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_69": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_70": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_71": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_72": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_73": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_74": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_75": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_76": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_77": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_78": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_79": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_80": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_81": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "XIAO_82": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "LED_lens": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "LED_lead_34.7": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "LED_lead_37.24": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TRRS_boot": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TRRS_body": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TRRS_Sleeve": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TRRS_Ring2": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TRRS_Ring1": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TRRS_Tip": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TRRS_insulator_110.7": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TRRS_insulator_113.7": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TRRS_insulator_116.7": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "USB_metal": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "USB_body": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "USB_boot": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "USB_cable": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "CableTie": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "PCB": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "WhiteCable": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TIP_wire": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "GND_wire": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TIP_conductor": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "TIP_conductor_solder": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "GND_conductor": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "GND_conductor_solder": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "RING1_park": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "RING2_park": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "RING1_conductor": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "RING1_solder": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "RING1_bottom_insulation": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "RING1_top_insulation": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "RING2_conductor": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "RING2_solder": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "RING2_bottom_insulation": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  },
+  "RING2_top_insulation": {
+    "base_mm3": 0.0,
+    "lid_mm3": 0.0
+  }
 }
