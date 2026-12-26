@@ -1,0 +1,74 @@
+{
+  "RevA4_PLA_base.stl": {
+    "solid": true,
+    "bbox_mm": [
+      53.0,
+      73.0,
+      8.0
+    ]
+  },
+  "RevA4_PLA_coupon_loose_base.stl": {
+    "solid": true,
+    "bbox_mm": [
+      8.050000190734863,
+      26.5,
+      8.0
+    ]
+  },
+  "RevA4_PLA_coupon_loose_lid.stl": {
+    "solid": true,
+    "bbox_mm": [
+      8.050000190734863,
+      26.5,
+      7.800000095367437
+    ]
+  },
+  "RevA4_PLA_coupon_nominal_base.stl": {
+    "solid": true,
+    "bbox_mm": [
+      8.050000190734863,
+      26.5,
+      8.0
+    ]
+  },
+  "RevA4_PLA_coupon_nominal_lid.stl": {
+    "solid": true,
+    "bbox_mm": [
+      8.050000190734863,
+      26.5,
+      7.800000095367437
+    ]
+  },
+  "RevA4_PLA_coupon_pull_base.stl": {
+    "solid": true,
+    "bbox_mm": [
+      27.0,
+      15.5,
+      8.0
+    ]
+  },
+  "RevA4_PLA_coupon_tight_base.stl": {
+    "solid": true,
+    "bbox_mm": [
+      8.050000190734863,
+      26.5,
+      8.0
+    ]
+  },
+  "RevA4_PLA_coupon_tight_lid.stl": {
+    "solid": true,
+    "bbox_mm": [
+      8.050000190734863,
+      26.5,
+      7.800000095367437
+    ]
+  },
+  "RevA4_PLA_lid.stl": {
+    "solid": true,
+    "bbox_mm": [
+      53.0,
+      65.0,
+      7.800000095367437
+    ]
+  }
+}

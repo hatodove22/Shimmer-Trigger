@@ -1,0 +1,29 @@
+Designator,MPN,Value,LCSC candidate,Assembly,Footprint
+A1,Seeed 102010428,XIAO RP2040,,manual/consign,ShimmerTrigger:XIAO_RP2040_Castellated_Direct
+Q1,AO3401A,AO3401A,C15127,PCBA,ShimmerTrigger:SOT-23
+R1,10k 1%,10k,C25804,PCBA,ShimmerTrigger:R_0603_1608Metric
+R2,220R 1%,220R,C22962,PCBA,ShimmerTrigger:R_0603_1608Metric
+R3,120R 1%,120R,C22787,PCBA,ShimmerTrigger:R_0603_1608Metric
+D1,WP7113SGD (manual fit),Green 5mm LED,,manual/consign,ShimmerTrigger:LED_D5.0mm
+U1,NXE1S0505MC-R7,NXE1S0505MC,C6621945,manual/consign,ShimmerTrigger:Converter_DCDC_Murata_NXExSxxxxMC_SMD
+L1,SRN4018-150M,15uH,C6235060,manual/consign,ShimmerTrigger:L_Bourns-SRN4018
+C1,4.7uF 25V X5R,4.7uF 25V,C1779,PCBA,ShimmerTrigger:C_0805_2012Metric
+C2,4.7uF 25V X5R,4.7uF 25V,C1779,PCBA,ShimmerTrigger:C_0805_2012Metric
+U2,LTV-817S-TA1-B,LTV-817S-TA1-B,C109226,PCBA,ShimmerTrigger:SMDIP-4_W7.62mm
+C3,10uF 25V X5R,10uF 25V,C15850,PCBA,ShimmerTrigger:C_0805_2012Metric
+R4,390R 0.25W 1%,390R 0.25W,C4491,PCBA,ShimmerTrigger:R_1206_3216Metric
+R5,390R 0.25W 1%,390R 0.25W,C4491,PCBA,ShimmerTrigger:R_1206_3216Metric
+U3,TPS70925DBVR,TPS70925DBVR,C575570,PCBA,ShimmerTrigger:SOT-23-5
+C4,10uF 25V X5R,10uF 25V,C15850,PCBA,ShimmerTrigger:C_0805_2012Metric
+R6,2.2k 1%,2.2k,C4190,PCBA,ShimmerTrigger:R_0603_1608Metric
+R7,1k 1%,1k,C21190,PCBA,ShimmerTrigger:R_0603_1608Metric
+U4,TLV431AIDBZR,TLV431AIDBZR,C56765,PCBA,ShimmerTrigger:SOT-23
+R8,12.1k 1%,12.1k,C100740,PCBA,ShimmerTrigger:R_0603_1608Metric
+R9,10k 1%,10k,C25804,PCBA,ShimmerTrigger:R_0603_1608Metric
+D2,BAT54S,BAT54S,C181201,PCBA,ShimmerTrigger:SOT-23
+J1,Korean Hroparts PJ-320D-4A,PJ-320D-4A,C95562,DNP alternate,ShimmerTrigger:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal
+J2,SM02B-GHS-TB(LF)(SN),SM02B-GHS-TB,C189893,PCBA,ShimmerTrigger:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal
+H1,M2,M2 mounting,,mechanical,ShimmerTrigger:MountingHole_2.2mm_M2
+H2,M2,M2 mounting,,mechanical,ShimmerTrigger:MountingHole_2.2mm_M2
+H3,M2,M2 mounting,,mechanical,ShimmerTrigger:MountingHole_2.2mm_M2
+H4,M2,M2 mounting,,mechanical,ShimmerTrigger:MountingHole_2.2mm_M2

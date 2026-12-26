@@ -1,0 +1,47 @@
+[
+  {
+    "file": "slice_RevA4_PLA_base.gcode",
+    "layers": 40,
+    "support_paths": 0
+  },
+  {
+    "file": "slice_RevA4_PLA_coupon_loose_base.gcode",
+    "layers": 40,
+    "support_paths": 0
+  },
+  {
+    "file": "slice_RevA4_PLA_coupon_loose_lid.gcode",
+    "layers": 39,
+    "support_paths": 0
+  },
+  {
+    "file": "slice_RevA4_PLA_coupon_nominal_base.gcode",
+    "layers": 40,
+    "support_paths": 0
+  },
+  {
+    "file": "slice_RevA4_PLA_coupon_nominal_lid.gcode",
+    "layers": 39,
+    "support_paths": 0
+  },
+  {
+    "file": "slice_RevA4_PLA_coupon_pull_base.gcode",
+    "layers": 40,
+    "support_paths": 0
+  },
+  {
+    "file": "slice_RevA4_PLA_coupon_tight_base.gcode",
+    "layers": 40,
+    "support_paths": 0
+  },
+  {
+    "file": "slice_RevA4_PLA_coupon_tight_lid.gcode",
+    "layers": 39,
+    "support_paths": 0
+  },
+  {
+    "file": "slice_RevA4_PLA_lid.gcode",
+    "layers": 39,
+    "support_paths": 0
+  }
+]

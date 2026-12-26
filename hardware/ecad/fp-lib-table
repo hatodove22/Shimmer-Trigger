@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "ShimmerTrigger")(type "KiCad")(uri "${KIPRJMOD}/ShimmerTrigger.pretty")(options "")(descr "Local footprint cache")))
